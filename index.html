@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ro">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Zona VR – Comănești</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Space+Grotesk:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ───── NAV ───── -->
+    <nav id="navbar">
+        <a href="#hero" class="nav-logo">
+            <img src="images/vr 1.jpeg" alt="Zona VR Logo" />
+            <span class="nav-logo-text">Zona <span class="nav-logo-vr">VR</span></span>
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Meniu">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#despre">Despre</a></li>
+            <li><a href="#jocuri">Jocuri</a></li>
+            <li><a href="#galerie">Galerie</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#contact" class="nav-cta">Rezervă acum</a></li>
+        </ul>
+    </nav>
+
+    <!-- ───── HERO ───── -->
+    <section id="hero">
+        <canvas id="hexCanvas"></canvas>
+        <div class="hero-content">
+            <div class="hero-badge">📍 Comănești, jud. Bacău</div>
+            <h1>
+                <span class="hero-line">Intră în</span>
+                <span class="hero-line glow-text">Realitatea Virtuală</span>
+            </h1>
+            <p class="hero-sub">
+                Studio VR cu Valve Index — cea mai bună cască de pe piață.<br />
+                Experiențe imersive pentru toți, de la racing sim la box și aventuri spațiale.
+            </p>
+            <div class="hero-btns">
+                <a href="#jocuri" class="btn btn-primary">Descoperă jocurile</a>
+                <a href="#contact" class="btn btn-outline">Rezervă sesiunea</a>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ───── DESPRE ───── -->
+    <section id="despre">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Cine suntem</span>
+                <h2>VR de <span class="cyan">nivel înalt</span><br />în Comănești</h2>
+            </div>
+            <div class="despre-grid">
+                <div class="despre-text">
+                    <p>
+                        <strong>Zona VR</strong> este primul studio de realitate virtuală din Comănești — un spațiu
+                        dedicat tinerilor care vor să trăiască experiențe de neuitat fără să plece din oraș.
+                    </p>
+                    <p>
+                        Folosim <strong>Valve Index</strong>, una dintre cele mai avansate căști VR din lume, cu
+                        rezoluție cristalină și tracking precis, pentru ca fiecare sesiune să fie cât mai realistă și
+                        imersivă.
+                    </p>
+                    <p>
+                        Fie că vrei să urci pe podiumul de Formula 1, să boxezi cu campioni sau să zbori prin canioane —
+                        la Zona VR o faci cu adevărat.
+                    </p>
+                    <ul class="feature-list">
+                        <li><span class="icon">🎮</span> Valve Index – tracking complet &amp; 120Hz</li>
+                        <li><span class="icon">🏎️</span> Simulator racing cu volan Logitech</li>
+                        <li><span class="icon">👾</span> 20+ jocuri premium disponibile</li>
+                        <li><span class="icon">📅</span> Sesiuni la preț fix, rezervare rapidă</li>
+                    </ul>
+                </div>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <span class="stat-num">20+</span>
+                        <span class="stat-label">Jocuri</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num">120<small>Hz</small></span>
+                        <span class="stat-label">Refresh rate</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num">2K</span>
+                        <span class="stat-label">Per ochi</span>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-num">100%</span>
+                        <span class="stat-label">Adrenalină</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───── JOCURI ───── -->
+    <section id="jocuri">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Catalogul nostru</span>
+                <h2>Alege-ți <span class="cyan">aventura</span></h2>
+                <p class="section-sub">Click pe orice joc pentru a vedea trailerul.</p>
+            </div>
+            <div class="games-grid">
+
+                <div class="game-card" data-yt="vL39Sg2AqWg" data-title="Beat Saber">
+                    <div class="game-thumb">
+                        <img src="https://img.youtube.com/vi/vL39Sg2AqWg/maxresdefault.jpg" alt="Beat Saber"
+                            loading="lazy" />
+                        <div class="game-overlay"><span class="play-btn">▶</span></div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-tag">Ritm · Muzică</span>
+                        <h3>Beat Saber</h3>
+                        <p>Taie cuburi neon la ritm de muzică cu săbii laser. Simplu de început, imposibil de oprit.</p>
+                    </div>
+                </div>
+
+                <div class="game-card" data-yt="TDFN-E30jhU" data-title="Assetto Corsa">
+                    <div class="game-thumb">
+                        <img src="https://img.youtube.com/vi/TDFN-E30jhU/maxresdefault.jpg" alt="Assetto Corsa"
+                            loading="lazy" />
+                        <div class="game-overlay"><span class="play-btn">▶</span></div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-tag">Racing · Simulator</span>
+                        <h3>Assetto Corsa</h3>
+                        <p>Simulatorul de curse preferat de piloți profesioniști. Jucabil cu volanul nostru Logitech
+                            G29.</p>
+                    </div>
+                </div>
+
+                <div class="game-card" data-yt="pzG7Wc6mbwE" data-title="SUPERHOT VR">
+                    <div class="game-thumb">
+                        <img src="https://img.youtube.com/vi/pzG7Wc6mbwE/maxresdefault.jpg" alt="SUPERHOT VR"
+                            loading="lazy" />
+                        <div class="game-overlay"><span class="play-btn">▶</span></div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-tag">Acțiune · FPS</span>
+                        <h3>SUPERHOT VR</h3>
+                        <p>Timpul se mișcă doar când te miști tu. Cel mai inovator shooter VR — o experiență unică.</p>
+                    </div>
+                </div>
+
+                <div class="game-card" data-yt="KUwzpaReU5g" data-title="Pistol Whip">
+                    <div class="game-thumb">
+                        <img src="https://img.youtube.com/vi/KUwzpaReU5g/maxresdefault.jpg" alt="Pistol Whip"
+                            loading="lazy" />
+                        <div class="game-overlay"><span class="play-btn">▶</span></div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-tag">Ritm · Shooter</span>
+                        <h3>Pistol Whip</h3>
+                        <p>John Wick întâlnește VR-ul. Dodgezi gloanțe și elimini inamici pe ritmul unui soundtrack
+                            epic.</p>
+                    </div>
+                </div>
+
+                <div class="game-card" data-yt="t3wkvBpU7JY" data-title="GORN 2">
+                    <div class="game-thumb">
+                        <img src="https://img.youtube.com/vi/t3wkvBpU7JY/maxresdefault.jpg" alt="GORN 2"
+                            loading="lazy" />
+                        <div class="game-overlay"><span class="play-btn">▶</span></div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-tag">Acțiune · Gladiator</span>
+                        <h3>GORN 2</h3>
+                        <p>Simulator de gladiator cu fizică completă. 35 arme, 5 arene, violență cartoon în stil absurd.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="game-card" data-yt="jtnfWaF81yg" data-title="Job Simulator">
+                    <div class="game-thumb">
+                        <img src="https://img.youtube.com/vi/jtnfWaF81yg/maxresdefault.jpg" alt="Job Simulator"
+                            loading="lazy" />
+                        <div class="game-overlay"><span class="play-btn">▶</span></div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-tag">Comedie · Sandbox</span>
+                        <h3>Job Simulator</h3>
+                        <p>Robotii au preluat toate joburile. Acum poți simula cum e să „lucrezi" — dar haotic și
+                            amuzant.</p>
+                    </div>
+                </div>
+
+                <div class="game-card" data-yt="3VpK-iB6Joo" data-title="RUSH">
+                    <div class="game-thumb">
+                        <img src="https://img.youtube.com/vi/3VpK-iB6Joo/maxresdefault.jpg" alt="RUSH" loading="lazy" />
+                        <div class="game-overlay"><span class="play-btn">▶</span></div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-tag">Zbor · Adrenalină</span>
+                        <h3>RUSH</h3>
+                        <p>Zboară în wingsuit prin canioane și munți la viteză maximă. Adrenalina pură în VR.</p>
+                    </div>
+                </div>
+
+                <div class="game-card" data-yt="A0lMg-loz0E" data-title="Creed: Rise to Glory">
+                    <div class="game-thumb">
+                        <img src="https://img.youtube.com/vi/A0lMg-loz0E/maxresdefault.jpg" alt="Creed Rise to Glory"
+                            loading="lazy" />
+                        <div class="game-overlay"><span class="play-btn">▶</span></div>
+                    </div>
+                    <div class="game-info">
+                        <span class="game-tag">Sport · Box</span>
+                        <h3>Creed: Rise to Glory</h3>
+                        <p>Urcă în ring ca Adonis Creed. Antrenează-te cu Rocky Balboa și cucerește campionatul.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ───── GALERIE ───── -->
+    <section id="galerie">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">La noi în studio</span>
+                <h2>Momente <span class="cyan">reale</span></h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/1.jpeg" alt="Casca Valve Index" loading="lazy" />
+                </div>
+                <div class="gallery-item">
+                    <img src="images/2.jpeg" alt="Simulator racing VR" loading="lazy" />
+                </div>
+                <div class="gallery-item">
+                    <img src="images/3.jpeg" alt="Sesiune VR" loading="lazy" />
+                </div>
+                <div class="gallery-item">
+                    <img src="images/4.jpeg" alt="Box in VR" loading="lazy" />
+                </div>
+                <div class="gallery-item">
+                    <img src="images/5.jpeg" alt="Actiune VR" loading="lazy" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───── PREȚURI ───── -->
+    <section id="preturi">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Tarife</span>
+                <h2>Cât costă <span class="cyan">o sesiune?</span></h2>
+            </div>
+            <div class="price-grid">
+                <div class="price-card">
+                    <div class="price-icon">⚡</div>
+                    <h3>30 min</h3>
+                    <div class="price-amount"><span class="price-num">30</span><span class="price-unit">lei</span></div>
+                    <p>Perfect pentru prima ta experiență VR. Alegi un joc, te familiarizezi cu echipamentul.</p>
+                    <a href="#contact" class="btn btn-outline btn-sm">Rezervă</a>
+                </div>
+                <div class="price-card featured">
+                    <div class="price-badge">POPULAR</div>
+                    <div class="price-icon">🔥</div>
+                    <h3>60 min</h3>
+                    <div class="price-amount"><span class="price-num">50</span><span class="price-unit">lei</span></div>
+                    <p>Sesiunea clasică. Timp suficient să explorezi 2–3 jocuri și să intri cu adevărat în imersie.</p>
+                    <a href="#contact" class="btn btn-primary btn-sm">Rezervă</a>
+                </div>
+                <div class="price-card">
+                    <div class="price-icon">👑</div>
+                    <h3>120 min</h3>
+                    <div class="price-amount"><span class="price-num">100</span><span class="price-unit">lei</span>
+                    </div>
+                    <p>Pentru VR enthusiasts serioși. Testezi întregul catalog și ieși transpirat, nu plictisit.</p>
+                    <a href="#contact" class="btn btn-outline btn-sm">Rezervă</a>
+                </div>
+            </div>
+            <p class="price-note">* Prețurile exacte le găsești contactându-ne. Reduceri disponibile pentru grupuri și
+                elevi.</p>
+        </div>
+    </section>
+
+    <!-- ───── CONTACT ───── -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Hai la noi</span>
+                <h2>Rezervă o <span class="cyan">sesiune</span></h2>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-item">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <strong>Adresă</strong>
+                            <p>Strada Republicii 3, Sc. A, 605200 Comănești</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📞</span>
+                        <div>
+                            <strong>Telefon</strong>
+                            <p><a href="tel:+40000000000">+40 756 355 690</a></p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">🕐</span>
+                        <div>
+                            <strong>Program</strong>
+                            <p>Luni–Vineri: 12:00 – 21:00<br />Sâmbătă–Duminică: 10:00 – 22:00</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon">📱</span>
+                        <div>
+                            <strong>Social Media</strong>
+                            <p>
+                                <a href="https://www.instagram.com/zona._vr/?hl=ro" target="_blank"
+                                    rel="noopener">Instagram</a> <br>
+                                <a href="https://www.facebook.com/teo.cozma.35?locale=ro_RO" target="_blank"
+                                    rel="noopener">Facebook</a> <br>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <form action="https://formspree.io/f/mwvdagbj" method="POST">
+                    <form class="contact-form" id="contactForm" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nume</label>
+                                <input type="text" id="name" name="name" placeholder="Alexandru Popescu" required />
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Telefon</label>
+                                <input type="tel" id="phone" name="phone" placeholder="07XX XXX XXX" required />
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="data">Data dorită</label>
+                            <input type="date" id="data" name="data" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="durata">Durata sesiunii</label>
+                            <select id="durata" name="durata" required>
+                                <option value="" disabled selected>Alege durata</option>
+                                <option value="30min"> 30 min</option>
+                                <option value="60min"> 60 min</option>
+                                <option value="90min">120 min</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="mesaj">Mesaj (opțional)</label>
+                            <textarea id="mesaj" name="mesaj" rows="3"
+                                placeholder="Vreți ceva specific? Mai aveți întrebări?"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">Trimite rezervarea →</button>
+                        <div class="form-success" id="formSuccess">
+                            ✅ Rezervarea a fost trimisă! Te contactăm în curând.
+                        </div>
+                    </form>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───── FOOTER ───── -->
+    <footer>
+        <div class="container footer-inner">
+            <div class="footer-logo">
+                <img src="images/vr 1.jpeg" alt="Zona VR" />
+            </div>
+            <p class="footer-tagline">Realitatea virtuală, la tine-n oraș.</p>
+            <nav class="footer-nav">
+                <a href="#despre">Despre</a>
+                <a href="#jocuri">Jocuri</a>
+                <a href="#galerie">Galerie</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <p class="footer-copy">© 2026 Zona VR – Comănești. Toate drepturile rezervate.</p>
+        </div>
+    </footer>
+
+    <!-- ───── MODAL YOUTUBE ───── -->
+    <div class="modal-overlay" id="ytModal">
+        <div class="modal-box">
+            <button class="modal-close" id="modalClose">✕</button>
+            <h3 class="modal-title" id="modalTitle"></h3>
+            <div class="modal-video">
+                <iframe id="ytFrame" src="" title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
